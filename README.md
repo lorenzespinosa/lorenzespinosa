@@ -39,7 +39,6 @@ Example n8n workflows and code. They show an approach, not a finished system. Ad
 - **[airtable-automation-toolkit](https://github.com/lorenzespinosa/airtable-automation-toolkit)**: Python examples for Airtable staging, error queues, audit events and record sync.
 - **[openphone-n8n-connector](https://github.com/lorenzespinosa/openphone-n8n-connector)**: OpenPhone events, contact sync and SMS drafts. Review consent and approval handling first.
 - **[n8n-ai-agent-delegator](https://github.com/lorenzespinosa/n8n-ai-agent-delegator)**: request routing to specialist workflows. Approval points are placeholders you must build out.
-- **[openclaw-n8n-stack](https://github.com/lorenzespinosa/openclaw-n8n-stack)**: a Docker Compose setup with n8n and PostgreSQL. Review configuration and security first.
 
 Client work is confidential. The repositories above are my own tools and examples, not a client's systems, records or results.
 
