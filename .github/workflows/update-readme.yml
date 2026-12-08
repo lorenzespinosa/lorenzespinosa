@@ -1,8 +1,8 @@
-name: Auto-Update README Timestamp
+name: Update latest posts
 
 on:
   schedule:
-    - cron: "0 0 * * 1" # Every Monday at midnight UTC
+    - cron: "17 6 * * 1" # Mondays 06:17 UTC
   workflow_dispatch:
 
 jobs:
@@ -14,16 +14,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Update timestamp
-        run: |
-          TIMESTAMP=$(date -u +"%B %d, %Y")
-          sed -i "s/{{LAST_UPDATED}}/$TIMESTAMP/g" README.md
-          sed -i "s/<!-- Last auto-updated: .* -->/<!-- Last auto-updated: $TIMESTAMP -->/" README.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pull latest posts from lorenzespinosa.com
+        run: python .github/scripts/latest_posts.py
+
       - name: Commit and push
         run: |
+          git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git diff --quiet && exit 0
           git add README.md
-          git commit -m "chore: auto-update README timestamp"
+          git commit -m "chore: update latest posts"
           git push
