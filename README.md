@@ -34,6 +34,7 @@ Small, tested command line tools for teams that keep n8n workflows in version co
 
 Example n8n workflows and code. They show an approach, not a finished system. Adapt and test them in your own environment before use.
 
+- **[Missed Call Rescue](https://github.com/lorenzespinosa/missed-call-rescue)**: [Try the demo](https://lorenzespinosa.com/missed-call-rescue/). A caller books while a follow-up text is waiting. See why the workflow cancels it, then try the same call without a booking.
 - **[n8n-error-handling-pattern](https://github.com/lorenzespinosa/n8n-error-handling-pattern)**: retry, fallback, dead-letter review and event logging.
 - **[n8n-legal-ops-templates](https://github.com/lorenzespinosa/n8n-legal-ops-templates)**: intake, missed-call follow-up, billing sync and routing, plus a local test sandbox with a review step.
 - **[airtable-automation-toolkit](https://github.com/lorenzespinosa/airtable-automation-toolkit)**: Python examples for Airtable staging, error queues, audit events and record sync.
