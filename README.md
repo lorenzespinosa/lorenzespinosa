@@ -1,31 +1,49 @@
-# Lorenz Leslie Espinosa
+<div align="center">
+  <img width="100%" alt="Lorenz Leslie Espinosa, IT Systems and Automation Consultant" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1c2333&height=200&section=header&text=Lorenz%20Leslie%20Espinosa&fontSize=42&fontColor=7aa2f7&fontAlignY=35&desc=IT%20Systems%20and%20Automation%20Consultant&descSize=17&descColor=8b949e&descAlignY=57" />
+</div>
 
-**AI Automation Engineer** · Philippines · Remote
+<p align="center"><strong>I connect the tools your team already uses, test the failure paths, and support it after launch.</strong></p>
 
-I build AI-powered workflows, connect business systems, and keep automations reliable after launch.
+<p align="center">
+  <a href="https://lorenzespinosa.com">lorenzespinosa.com</a> ·
+  <a href="mailto:renzespinosa13@gmail.com?subject=Business%20systems%20integration">Email</a> ·
+  <a href="https://www.linkedin.com/in/lorenz-leslie-espinosa/">LinkedIn</a>
+</p>
 
-I started in IT support. When I hand over a workflow, I document how to spot a failed step, who should handle it and how to try again.
+<div align="center">
+  <img alt="n8n" src="https://img.shields.io/badge/n8n-Workflow%20Automation-0d1117?style=flat-square&labelColor=0d1117&color=7aa2f7" />
+  <img alt="API integrations" src="https://img.shields.io/badge/APIs-Integrations-0d1117?style=flat-square&labelColor=0d1117&color=7dcfff" />
+  <img alt="Ongoing support" src="https://img.shields.io/badge/Support-After%20Launch-0d1117?style=flat-square&labelColor=0d1117&color=9ece6a" />
+</div>
 
-[Explore my work](https://lorenzespinosa.com/) · [Assess a workflow](https://lorenzespinosa.com/automation-assessment/) · [LinkedIn](https://www.linkedin.com/in/lorenz-leslie-espinosa)
+I work with small teams and larger organizations. When forms, inboxes and internal systems do not pass information cleanly, I map the handoff, build the integration with n8n, APIs and webhooks, test missing data and failed steps, and write down how to run it.
 
-**Three offline demos:** [Spot a missing order alert](https://github.com/lorenzespinosa/n8n-diff/tree/main/examples) · [Check a payments workflow](https://github.com/lorenzespinosa/n8n-audit/tree/main/examples) · [Decide when to stop retrying](https://github.com/lorenzespinosa/n8n-error-handling-pattern/tree/main/examples)
+My background in IT support and systems administration means I plan for access, infrastructure changes, troubleshooting and the people who will operate the workflow, not just a demo that runs once.
 
-These examples use sample data. They do not show client systems or results.
+## Tools I wrote
 
-## What I check before a change goes live
+Small, tested command line tools for teams that keep n8n workflows in version control.
 
-- **Will anyone notice if it fails?** In this [sample audit](https://github.com/lorenzespinosa/n8n-audit#sample-report), a payments workflow scores 80/100 but gets zero for error handling. That's where I'd start.
-- **Who still gets notified?** This [sample order workflow comparison](https://github.com/lorenzespinosa/n8n-diff#example) shows that an edit removed a Slack alert. I'd check who gets the message now before switching it on.
-- **What's in the file we're sharing?** [n8n-lint](https://github.com/lorenzespinosa/n8n-lint#sample-output) flags common mistakes in exported workflows before import.
+- **[n8n-lint](https://github.com/lorenzespinosa/n8n-lint)**: checks n8n workflow files before import. 16 rules for schema problems, exposed credential strings and common mistakes. 284 tests, GitHub Action included.
+- **[n8n-audit](https://github.com/lorenzespinosa/n8n-audit)**: scores each workflow 0 to 100 across five categories and writes a plain report in markdown, HTML or JSON. 100 tests, no runtime dependencies.
+- **[n8n-diff](https://github.com/lorenzespinosa/n8n-diff)**: shows what really changed between two workflow exports and ignores export noise. 95 tests, no dependencies.
+- **[n8n-antipatterns](https://github.com/lorenzespinosa/n8n-antipatterns)**: a catalog of 30 common n8n mistakes with the symptom, the fix and a public source for each.
+- **[depsweep](https://github.com/lorenzespinosa/depsweep)**: upgrades in-range npm, pnpm and pip dependencies across many repos, runs each project's checks and puts a repo back when they fail. 196 tests.
 
-## More examples
+## Example patterns
 
-- [Airtable follow-up queue](https://github.com/lorenzespinosa/airtable-automation-toolkit): find records that still need attention.
-- [Failure handling in n8n](https://github.com/lorenzespinosa/n8n-error-handling-pattern): compare a fallback with a handoff for review. Unlike the offline lab, the files in `workflows/` are for study only.
-- [depsweep](https://github.com/lorenzespinosa/depsweep): preview dependency updates across projects before making changes.
+Example n8n workflows and code. They show an approach, not a finished system. Adapt and test them in your own environment before use.
 
-I also contributed a [merged change to GSD Core](https://github.com/open-gsd/gsd-core/pull/4118) that asks whether a simpler solution would meet the same need.
+- **[n8n-error-handling-pattern](https://github.com/lorenzespinosa/n8n-error-handling-pattern)**: retry, fallback, dead-letter review and event logging.
+- **[n8n-legal-ops-templates](https://github.com/lorenzespinosa/n8n-legal-ops-templates)**: intake, missed-call follow-up, billing sync and routing, plus a local test sandbox with a review step.
+- **[airtable-automation-toolkit](https://github.com/lorenzespinosa/airtable-automation-toolkit)**: Python examples for Airtable staging, error queues, audit events and record sync.
+- **[openphone-n8n-connector](https://github.com/lorenzespinosa/openphone-n8n-connector)**: OpenPhone events, contact sync and SMS drafts. Review consent and approval handling first.
+- **[n8n-ai-agent-delegator](https://github.com/lorenzespinosa/n8n-ai-agent-delegator)**: request routing to specialist workflows. Approval points are placeholders you must build out.
 
-## Working together
+Client work is confidential. The repositories above are my own tools and examples, not a client's systems, records or results.
 
-I build integrations with n8n, APIs and webhooks, and provide documentation and ongoing support. [Tell me about one step your team still does by hand](https://lorenzespinosa.com/#final-h). Please leave out client names, matter details and confidential information.
+## Work with me
+
+[Email me](mailto:renzespinosa13@gmail.com?subject=Business%20systems%20integration) with the goal and the tools involved, or [connect on LinkedIn](https://www.linkedin.com/in/lorenz-leslie-espinosa/). Please leave out client names, records and confidential details in the first message. More at [lorenzespinosa.com](https://lorenzespinosa.com).
+
+<p align="center"><sub>IT systems · n8n · APIs and webhooks · testing · documentation · ongoing support</sub></p>
