@@ -10,20 +10,6 @@ I started in IT support. When I hand over a workflow, I document how to spot a f
 
 **Three offline demos:** [Spot a missing order alert](https://github.com/lorenzespinosa/n8n-diff/tree/main/examples) · [Check a payments workflow](https://github.com/lorenzespinosa/n8n-audit/tree/main/examples) · [Decide when to stop retrying](https://github.com/lorenzespinosa/n8n-error-handling-pattern/tree/main/examples)
 
-## A form comes in. When should it reach your CRM?
-
-A form can land in a manager's review queue and still go straight into the customer database. I wanted to check that a workflow would actually wait for a decision.
-
-I built a local n8n demo with fictional records, a simulated reviewer and a test CRM. Here's what the tests recorded:
-
-| Scenario | Attempts to save | Records saved |
-| :--- | ---: | ---: |
-| No approval | 0 | 0 |
-| Approved | 1 | 1 |
-| Approved, simulated failure before saving, one deliberate retry | 2 | 1 |
-
-[Read the walkthrough](https://github.com/lorenzespinosa/n8n-legal-ops-templates/blob/main/docs/case-study.md) · [Check the recorded results](https://github.com/lorenzespinosa/n8n-legal-ops-templates/blob/main/docs/evidence-summary.md#per-case-counted-results)
-
 These examples use sample data. They do not show client systems or results.
 
 ## What I check before a change goes live
