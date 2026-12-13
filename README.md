@@ -1,8 +1,8 @@
 <div align="center">
-  <img width="100%" alt="Lorenz Leslie Espinosa, IT Systems and Automation Consultant" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1c2333&height=200&section=header&text=Lorenz%20Leslie%20Espinosa&fontSize=42&fontColor=7aa2f7&fontAlignY=35&desc=IT%20Systems%20and%20Automation%20Consultant&descSize=17&descColor=8b949e&descAlignY=57" />
+  <img width="100%" alt="Lorenz Leslie Espinosa, AI Automation Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1c2333&height=200&section=header&text=Lorenz%20Leslie%20Espinosa&fontSize=42&fontColor=7aa2f7&fontAlignY=35&desc=AI%20Automation%20Engineer&descSize=17&descColor=8b949e&descAlignY=57" />
 </div>
 
-<p align="center"><strong>I connect the tools your team already uses, test the failure paths, and support it after launch.</strong></p>
+<p align="center"><strong>I connect the tools your team already uses, test the failure paths, and support the workflows after launch.</strong></p>
 
 <p align="center">
   <a href="https://lorenzespinosa.com">lorenzespinosa.com</a> ·
@@ -16,7 +16,7 @@
   <img alt="Ongoing support" src="https://img.shields.io/badge/Support-After%20Launch-0d1117?style=flat-square&labelColor=0d1117&color=9ece6a" />
 </div>
 
-I work with small teams and larger organizations. When forms, inboxes and internal systems do not pass information cleanly, I map the handoff, build the integration with n8n, APIs and webhooks, test missing data and failed steps, and write down how to run it.
+I build workflow automation and API integrations for small teams and larger organizations. When forms, inboxes and internal systems do not pass information cleanly, I map the handoff, build the integration with n8n, APIs and webhooks, test missing data and failed steps, and write down how to run it. The Missed Call Rescue example below shows one such handoff: a caller books online while a follow-up text is waiting, so the workflow has to cancel the text before it goes out.
 
 My background in IT support and systems administration means I plan for access, infrastructure changes, troubleshooting and the people who will operate the workflow, not just a demo that runs once.
 
@@ -25,8 +25,8 @@ My background in IT support and systems administration means I plan for access, 
 Small, tested command line tools for teams that keep n8n workflows in version control.
 
 - **[n8n-lint](https://github.com/lorenzespinosa/n8n-lint)**: checks n8n workflow files before import. 16 rules for schema problems, exposed credential strings and common mistakes. 284 tests, GitHub Action included.
-- **[n8n-audit](https://github.com/lorenzespinosa/n8n-audit)**: scores each workflow 0 to 100 across five categories and writes a plain report in markdown, HTML or JSON. 100 tests, no runtime dependencies.
-- **[n8n-diff](https://github.com/lorenzespinosa/n8n-diff)**: shows what really changed between two workflow exports and ignores export noise. 95 tests, no dependencies.
+- **[n8n-audit](https://github.com/lorenzespinosa/n8n-audit)**: scores each workflow 0 to 100 across five categories and writes a plain report in markdown, HTML or JSON. 103 tests, no runtime dependencies.
+- **[n8n-diff](https://github.com/lorenzespinosa/n8n-diff)**: shows what really changed between two workflow exports and ignores export noise. 120 tests, no dependencies.
 - **[n8n-antipatterns](https://github.com/lorenzespinosa/n8n-antipatterns)**: a catalog of 30 common n8n mistakes with the symptom, the fix and a public source for each.
 - **[depsweep](https://github.com/lorenzespinosa/depsweep)**: upgrades in-range npm, pnpm and pip dependencies across many repos, runs each project's checks and puts a repo back when they fail. 196 tests.
 
