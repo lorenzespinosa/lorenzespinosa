@@ -24,22 +24,20 @@ My background in IT support and systems administration means I plan for access, 
 
 Small, tested command line tools for teams that keep n8n workflows in version control.
 
-- **[n8n-lint](https://github.com/lorenzespinosa/n8n-lint)**: checks n8n workflow files before import. 16 rules for schema problems, exposed credential strings and common mistakes. 284 tests, GitHub Action included.
-- **[n8n-audit](https://github.com/lorenzespinosa/n8n-audit)**: scores each workflow 0 to 100 across five categories and writes a plain report in markdown, HTML or JSON. 103 tests, no runtime dependencies.
-- **[n8n-diff](https://github.com/lorenzespinosa/n8n-diff)**: shows what really changed between two workflow exports and ignores export noise. 120 tests, no dependencies.
+- **[n8n-lint](https://github.com/lorenzespinosa/n8n-lint)**: checks n8n workflow files before import. 16 rules for schema problems, exposed credential strings and common mistakes. Tested, with a GitHub Action included.
+- **[n8n-audit](https://github.com/lorenzespinosa/n8n-audit)**: scores each workflow 0 to 100 across five categories and writes a plain report in markdown, HTML or JSON. Tested, no runtime dependencies.
+- **[n8n-diff](https://github.com/lorenzespinosa/n8n-diff)**: shows what really changed between two workflow exports and ignores export noise. Tested, no dependencies.
 - **[n8n-antipatterns](https://github.com/lorenzespinosa/n8n-antipatterns)**: a catalog of 30 common n8n mistakes with the symptom, the fix and a public source for each.
-- **[depsweep](https://github.com/lorenzespinosa/depsweep)**: upgrades in-range npm, pnpm and pip dependencies across many repos, runs each project's checks and puts a repo back when they fail. 196 tests.
+- **[depsweep](https://github.com/lorenzespinosa/depsweep)**: upgrades in-range npm, pnpm and pip dependencies across many repos, runs each project's checks and puts a repo back when they fail.
 
 ## Example patterns
 
 Example n8n workflows and code. They show an approach, not a finished system. Adapt and test them in your own environment before use.
 
 - **[Missed Call Rescue](https://github.com/lorenzespinosa/missed-call-rescue)**: [Try the demo](https://lorenzespinosa.com/missed-call-rescue/). A caller books while a follow-up text is waiting. See why the workflow cancels it, then try the same call without a booking.
+- **[n8n-legal-ops-templates](https://github.com/lorenzespinosa/n8n-legal-ops-templates)**: a local demo that holds a new client request until a reviewer approves it. In its recorded tests, with made-up data and a simulated reviewer, nothing reached the mock CRM without approval.
 - **[n8n-error-handling-pattern](https://github.com/lorenzespinosa/n8n-error-handling-pattern)**: retry, fallback, dead-letter review and event logging.
-- **[n8n-legal-ops-templates](https://github.com/lorenzespinosa/n8n-legal-ops-templates)**: intake, missed-call follow-up, billing sync and routing, plus a local test sandbox with a review step.
-- **[airtable-automation-toolkit](https://github.com/lorenzespinosa/airtable-automation-toolkit)**: Python examples for Airtable staging, error queues, audit events and record sync.
 - **[openphone-n8n-connector](https://github.com/lorenzespinosa/openphone-n8n-connector)**: OpenPhone events, contact sync and SMS drafts. Review consent and approval handling first.
-- **[n8n-ai-agent-delegator](https://github.com/lorenzespinosa/n8n-ai-agent-delegator)**: request routing to specialist workflows. Approval points are placeholders you must build out.
 
 Client work is confidential. The repositories above are my own tools and examples, not a client's systems, records or results.
 
