@@ -35,6 +35,7 @@ Small, tested command line tools for teams that keep n8n workflows in version co
 
 Example n8n workflows and code. They show an approach, not a finished system. Adapt and test them in your own environment before use.
 
+- **[Intake Reader](https://github.com/lorenzespinosa/intake-reader)**: [Try the demo](https://lorenzespinosa.com/intake-reader/). AI turns a messy inquiry into an intake record and shows the words behind every answer. The page publishes its score on 100 made-up messages, including the one it got wrong.
 - **[Missed Call Rescue](https://github.com/lorenzespinosa/missed-call-rescue)**: [Try the demo](https://lorenzespinosa.com/missed-call-rescue/). A caller books while a follow-up text is waiting. See why the workflow cancels it, then try the same call without a booking.
 - **[n8n-legal-ops-templates](https://github.com/lorenzespinosa/n8n-legal-ops-templates)**: a local demo that holds a new client request until a reviewer approves it. In its recorded tests, with made-up data and a simulated reviewer, nothing reached the mock CRM without approval. Three more templates wait for approval on a form before they send a text, assign a case or post billing.
 - **[n8n-error-handling-pattern](https://github.com/lorenzespinosa/n8n-error-handling-pattern)**: retry, fallback, dead-letter review and event logging.
