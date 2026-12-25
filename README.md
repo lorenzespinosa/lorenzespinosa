@@ -25,9 +25,9 @@ My background in IT support and systems administration means I plan for access, 
 Small, tested command line tools for teams that keep n8n workflows in version control, and an n8n node for Quo.
 
 - **[n8n-nodes-quo](https://github.com/lorenzespinosa/n8n-nodes-quo)**: a community node that connects n8n to Quo (formerly OpenPhone) for missed calls, texts and contacts, on Quo's current API. Early version, tested against a local stand-in and not yet on a live Quo account.
-- **[n8n-lint](https://github.com/lorenzespinosa/n8n-lint)**: checks n8n workflow files before import. 16 rules for schema problems, exposed credential strings and common mistakes. Tested, with a GitHub Action included.
+- **[n8n-lint](https://github.com/lorenzespinosa/n8n-lint)**: checks n8n workflow files before import. 16 rules for schema problems, exposed credential strings and common mistakes. On npm as [`@lorenzespinosa/n8n-lint`](https://www.npmjs.com/package/@lorenzespinosa/n8n-lint), with a GitHub Action included.
 - **[n8n-audit](https://github.com/lorenzespinosa/n8n-audit)**: scores each workflow 0 to 100 across five categories and writes a plain report in markdown, HTML or JSON. Tested, no runtime dependencies.
-- **[n8n-diff](https://github.com/lorenzespinosa/n8n-diff)**: shows what really changed between two workflow exports and ignores export noise. Tested, no dependencies.
+- **[n8n-diff](https://github.com/lorenzespinosa/n8n-diff)**: shows what really changed between two workflow exports and ignores export noise. On npm as [`n8n-diff`](https://www.npmjs.com/package/n8n-diff), no dependencies.
 - **[n8n-antipatterns](https://github.com/lorenzespinosa/n8n-antipatterns)**: a catalog of 30 common n8n mistakes with the symptom, the fix and a public source for each.
 - **[depsweep](https://github.com/lorenzespinosa/depsweep)**: upgrades in-range npm, pnpm and pip dependencies across many repos, runs each project's checks and puts a repo back when they fail.
 
@@ -36,7 +36,7 @@ Small, tested command line tools for teams that keep n8n workflows in version co
 Example n8n workflows and code. They show an approach, not a finished system. Adapt and test them in your own environment before use.
 
 - **[Missed Call Rescue](https://github.com/lorenzespinosa/missed-call-rescue)**: [Try the demo](https://lorenzespinosa.com/missed-call-rescue/). A caller books while a follow-up text is waiting. See why the workflow cancels it, then try the same call without a booking.
-- **[n8n-legal-ops-templates](https://github.com/lorenzespinosa/n8n-legal-ops-templates)**: a local demo that holds a new client request until a reviewer approves it. In its recorded tests, with made-up data and a simulated reviewer, nothing reached the mock CRM without approval.
+- **[n8n-legal-ops-templates](https://github.com/lorenzespinosa/n8n-legal-ops-templates)**: a local demo that holds a new client request until a reviewer approves it. In its recorded tests, with made-up data and a simulated reviewer, nothing reached the mock CRM without approval. Three more templates wait for approval on a form before they send a text, assign a case or post billing.
 - **[n8n-error-handling-pattern](https://github.com/lorenzespinosa/n8n-error-handling-pattern)**: retry, fallback, dead-letter review and event logging.
 
 Client work is confidential. The repositories above are my own tools and examples, not a client's systems, records or results.
