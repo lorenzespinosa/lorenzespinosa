@@ -33,7 +33,7 @@ Small, tested tools for building and checking n8n workflows, an n8n node for Quo
 - **[n8n-antipatterns](https://github.com/lorenzespinosa/n8n-antipatterns)**: a catalog of 30 common n8n mistakes with the symptom, the fix and a public source for each.
 - **[depsweep](https://github.com/lorenzespinosa/depsweep)**: upgrades in-range npm, pnpm and pip dependencies across many repos, runs each project's checks and puts a repo back when they fail.
 
-## Fixes accepted by other projects
+## Contributor
 
 Small contributions to tools other people maintain.
 
