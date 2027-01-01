@@ -41,6 +41,9 @@ Small contributions to tools other people maintain.
 - **[Mole](https://github.com/tw93/Mole)**: Tab completion for names with spaces.
 - **[jq](https://github.com/jqlang/jq)**: a time zone trap, now explained in the manual.
 - **[GSD](https://github.com/open-gsd/gsd-core)**: plans now try the simplest solution first.
+- **[Airtable MCP server](https://github.com/domdomegg/airtable-mcp-server/pull/160)**: two tools that now accept a table's name, not only its ID.
+- **[OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF/pull/1871)**: garbled text when redoing OCR on pages that get rotated.
+- **[HyperFrames](https://github.com/heygen-com/hyperframes)**: pages that [start with a comment](https://github.com/heygen-com/hyperframes/pull/11067) rendered with the wrong styles, and a [false lint error](https://github.com/heygen-com/hyperframes/pull/11069) on scripts that only read a video's state.
 
 ## Example patterns
 
